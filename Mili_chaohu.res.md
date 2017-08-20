@@ -8,7 +8,7 @@ Please consider that these are still speculations.
 
 0x0010-??????: unknown blob  
 
-0x????-      : [[BMd raw bitmap|MI Bitmap Format]]
+0x????-      : [[BMd raw bitmap|MI Bitmap Format]]  
 0x????-      : BMd raw bitmap  
 0x????-      : BMd raw bitmap  
 [...]  
