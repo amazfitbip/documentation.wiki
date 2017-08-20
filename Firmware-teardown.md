@@ -1,5 +1,3 @@
-# Firmware teardown:
-
 Inside the MiFit.apk you can find the assets folder that contains a lot of stuff including firmware files for each mi gadgets.
 
 The firmware files for Amazfit Bit are:
