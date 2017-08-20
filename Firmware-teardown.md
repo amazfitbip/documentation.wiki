@@ -6,6 +6,11 @@ The firmware files for Amazfit Bit are:
 [[assets\Mili_chaohu.res|Mili_chaohu.res]]   
 
 
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
 |Apk version|  fw   |fw-md5                          |res|res-md5                         |gps |gps-md5
 |-----------|-------|--------------------------------|---|--------------------------------|----|
 |--------------------------------|
