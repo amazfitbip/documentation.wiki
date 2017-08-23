@@ -10,6 +10,5 @@ https://github.com/pangliang/miband-sdk-android
 https://github.com/pangliang/xiaomi-health-app-decompile  
 
 
-https://github.com/KashaMalaga/XiaomiMiBand (smali patch)
-https://bitbucket.org/OscarAcena/mibanda (python)
-https://github.com/DebVortex/mymi (miband2)
+https://github.com/KashaMalaga/XiaomiMiBand (smali patch)  
+https://bitbucket.org/OscarAcena/mibanda (python)  
