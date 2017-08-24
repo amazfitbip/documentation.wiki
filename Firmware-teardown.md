@@ -5,6 +5,8 @@ The firmware files for Amazfit Bit are:
 [[assets\Mili_chaohu.fw|Mili_chaohu.fw]]  
 [[assets\Mili_chaohu.res|Mili_chaohu.res]]  
 
+Original fw 0.0.7.90
+
 | Apk version | fw       | fw-md5                           | res | res-md5                          | gps  | gps-md5 |
 | ----------- | -------- | -------------------------------- | --- | -------------------------------- | ---- | ------- |
 | MiFit 2.4.2 | 0.0.1.6  | 1e1b94c3c815540ad46c437e8b543d5c | n/a | n/a                              | n/a  | n/a     |
