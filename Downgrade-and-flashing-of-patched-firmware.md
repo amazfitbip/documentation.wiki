@@ -15,12 +15,13 @@ Gadgetbridge will tell you you have a Mi Band.
 Minutes for gps and fw and 10 minutes for res)
 5) the watch will reboot itself, Gadgetbridge will still think it is
 updating, so force close it once
+6) you can uninstall gadgetbridge and reinstall a mi fit aligned with the installed firmware level.  deactivate autoupdate or you will get unespected firmware upgrade.
 
 I did this just now with an upgrade from 0.0.7.90 to 0.0.8.74, without
 problems, but still I don't want you to brick your watch. So AT YOUR
 OWN RISK 
 
 Successfull operations:
-0.0.7.90 --> 0.0.8.74. 
-0.0.8.20 --> 0.0.8.10. 
-0.0.8.10 --> 0.0.8.10 en.  
+0.0.7.90 --> 0.0.8.74 
+0.0.8.20 --> 0.0.8.10  
+0.0.8.10 --> 0.0.8.10 en  
