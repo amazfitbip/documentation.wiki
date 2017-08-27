@@ -11,7 +11,7 @@ Gadgetbridge will tell you you have a Mi Band.
 1) remove mifit
 2) compile Gadgetbridge from master and install
 3) pair your Amazfit Bip and connect
-4) install .gps, then .res, then .fw IMPORTANT ORDER (took about 20
+4) Open your favourite file manager and open.gps, then .res, then .fw file. You will be prompted to open with gadgetbridge. IMPORTANT ORDER (took about 20
 Minutes for gps and fw and 10 minutes for res)
 5) the watch will reboot itself, Gadgetbridge will still think it is
 updating, so force close it once
