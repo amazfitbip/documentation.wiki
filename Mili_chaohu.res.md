@@ -6,7 +6,9 @@ Please consider that these are still speculations.
 0x0006-0x0006: Version?   
 0x0007-0x000F: Filler  
 
-0x0010-??????: unknown blob  
+0x0010-0x0011: number of bitmap
+0x0012-(0x4 * n_of_bmp + 0x014) = references by address to bmp in the res file
+
 
 0x????-      : [[BMd raw bitmap|MI Bitmap Format]]  
 0x????-      : BMd raw bitmap  
