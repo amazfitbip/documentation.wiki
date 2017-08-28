@@ -16,3 +16,8 @@ Please consider that these are still speculations.
 [...]  
 0x????-      : possible checksum at the end (unconfirmed)   
 
+
+To get the offset on file of rex "n":  
+
+(0x0010[2] * 4 + 0x014) + (4 * n + 0x014[4])
+
