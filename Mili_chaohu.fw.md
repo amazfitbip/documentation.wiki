@@ -31,7 +31,11 @@ eg: /40 F2 2D 10/ -- 2d 10 = (2d 10 = id image 301)
    00046652  38 21 --> 00 21  
 * @0x0004609C - indoor submenu function  
    000460B6  39 21 --> 00 21  
+* 0x00044A50 - ride submenu function  
+   00044A6A  42 21 --> 00 21  
 * @0x00048D58 - walk submenu function  
    00048D72  40 21 --> 00 21  
+* @0x00045A34 - history submenu function  
+   00045A4E  43 21 --> 00 21  
 * @0x00047BB8 - activity setup submenu function  
    00047BD0  2C 21 --> 00 21  
