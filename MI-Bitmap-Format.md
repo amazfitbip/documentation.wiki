@@ -7,7 +7,7 @@ It seems a Raw indexed image (with a palette).
 0x00004-0x0004: width  
 0x00005-0x0005: always 0  
 0x00006-0x0006: height  
-0x00008-0x0008: ????  
+0x00008-0x0008: stride (= roundup(width*depth/8) )    
 0x00009-0x0009: always 0  
 0x0000A-0x000A: depth (bpp)  
 0x0000B-0x000C: number of word (4 bytes) composing the palette?  
