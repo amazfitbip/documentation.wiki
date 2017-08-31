@@ -6,7 +6,7 @@ Downgrade is possible, but not with mi fit.
 
 Firmware upgrade seems controlled by the firmware itself and are initiated using bluetooth.
 
-0.8.0.74
+0.8.0.74 (note: these patch is still untested)  
 To look for function easly you can look for these pattern
 eg: /40 F2 2D 10/ -- 2d 10 = (2d 10 = id image 301)
 
@@ -27,6 +27,8 @@ eg: /40 F2 2D 10/ -- 2d 10 = (2d 10 = id image 301)
    0004BAC2  42 21 --> 00 21  
 * @0x00046AA8 - activity menu function  
    00046ADA  40 21 --> 00 21  
+* @0x00046638 - outdoor submenu function  
+   00046652  38 21 --> 00 21  
 * @0x00048D58 - walk submenu function  
    00048D72  40 21 --> 00 21  
 * @0x00047BB8 - activity setup submenu function  
