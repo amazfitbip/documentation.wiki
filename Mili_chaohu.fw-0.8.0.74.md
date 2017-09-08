@@ -1,5 +1,3 @@
-Mili_chaohu.fw 0.8.0.74
-=======================
 (note: these patch is still untested)  
 To look for function easly you can look for these pattern
 eg: /40 F2 2D 10/ -- 2d 10 = (2d 10 = id image 301)
