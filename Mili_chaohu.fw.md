@@ -8,4 +8,5 @@ Firmware upgrade seems controlled by the firmware itself and are initiated using
 
 @0x9280 - probably secondary boot loader (maybe used for flash programming)
 
-[[Mili_chaohu.fw 0.8.0.74]] 
+[[Mili_chaohu.fw 0.0.8.74]] 
+[[Mili_chaohu.fw 0.0.8.88]] 
