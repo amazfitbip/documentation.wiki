@@ -17,3 +17,10 @@ Original fw 0.0.7.90
 | [[MiFit 3.0.4]] | 0.0.8.32 | 2e20c581bad02f849b1c7ddf9d2beb94 | 0A  | ddc3c7075de22e8a82229a5d4e660532 | n/a  | db27b914056153ff47f137fd0f91209e |
 | [[MiFit 3.0.5]] | 0.0.8.74 | bc0eccb54246a999ceb0052ed0f542d8 | 0C  | 88a6675421ae9a58b2d7b85a8782842d | n/a  | db27b914056153ff47f137fd0f91209e |
 | [[MiFit 3.0.6]] | 0.0.8.88 | | | | n/a  | |
+
+
+By looking for IT7259FW you get the touchscreen chip firmware. It is upgraded if necessary by the firmware itself:
+the 4 byte after this string are the touch screen firmware version  
+0.0.1.6: 1.13.0.5   
+0.0.8.10+: 1.13.1.6  
+
