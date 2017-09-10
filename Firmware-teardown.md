@@ -19,6 +19,8 @@ Original fw 0.0.7.90
 | [[MiFit 3.0.6]] | 0.0.8.88 | | | | n/a  | |
 
 
+By looking for CFG-59 you should get the touchscreen configuration data. (unconfirmed)
+
 By looking for IT7259FW you get the touchscreen chip firmware. It is upgraded if necessary by the firmware itself:
 the 4 byte after this string are the touch screen firmware version  
 0.0.1.6: 1.13.0.5   
