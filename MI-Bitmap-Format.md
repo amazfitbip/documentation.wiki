@@ -11,7 +11,7 @@ It seems a Raw indexed image (with a palette).
 0x00009-0x0009: always 0  
 0x0000A-0x000A: depth (bpp)  
 0x0000B-0x000C: number of word (4 bytes) composing the palette?  
-0x0000D-0x000F: 0-1 transparency
+0x0000D-0x000F: 0-1 transparency  
 0x00010-??????: Palette  
 0x?????-<eof> : raw image  
 
