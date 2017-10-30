@@ -30,4 +30,4 @@ eg: /40 F2 2D 10/ -- 2d 10 = (2d 10 = id image 301)
 * /4F F4 9F 70/ - history submenu function  
    43 21 --> 00 21  
 * /3B 21 5D 20/ - activity setup submenu function  
-   2C 21 --> 00 21  
+   2C 01 --> 00 01  
