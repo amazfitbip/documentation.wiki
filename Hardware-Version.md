@@ -14,6 +14,7 @@
 | CN |Amazfit GTS (LITE)| MILI_KESTREL_L||
 | W  |Amazfit GTS (LITE)| MILI_KESTREL_WL||
 | W  |Amazfit GTR (47mm)| MILI_FALCON_W|0x24|256| 0.31.19.17|sniff|
+| CN |Amazfit GTR (42mm)| MILI_HAWK|37/0x25||
 | W  |Amazfit GTR (42mm)| MILI_HAWK_W |38/0x26|257| 0.32.19.4|app mod|
 |    |Amazfit T-Rex|VULTURE|||
 |    |Amazfit GTR 42mm swarosky |MILI_HAWK_SWK|||
