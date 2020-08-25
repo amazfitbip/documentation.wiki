@@ -11,15 +11,16 @@
 | CN |MIB4 |MILI_|||V0.25.129.5, V0.25.130.5, V0.25.131.5 |https://geekdoing.com/threads/how-to-check-hardware-variants-mili_cinco-mi-band-4-mi-smart-band-4-of-the-mi-band-4.956/|
 | W  |MIB4 |MILI_CINCO_L|25|257|V0.25.17.5, V0.25.18.5, V0.25.19.5 |https://geekdoing.com/threads/how-to-check-hardware-variants-mili_cinco-mi-band-4-mi-smart-band-4-of-the-mi-band-4.956/|
 | CN |MIB4(nfc) |MILI_||| V0.25.131.21|https://geekdoing.com/threads/how-to-check-hardware-variants-mili_cinco-mi-band-4-mi-smart-band-4-of-the-mi-band-4.956/|
-| CN |Amazfit GTS (LITE)| MILI_KESTREL_L||
-| W  |Amazfit GTS (LITE)| MILI_KESTREL_WL||
-| W  |Amazfit GTR (47mm)| MILI_FALCON_W|0x24|256| 0.31.19.17|sniff|
-| CN |Amazfit GTR (42mm)| MILI_HAWK|37/0x25||
-| W  |Amazfit GTR (42mm)| MILI_HAWK_W |38/0x26|257| 0.32.19.4|app mod|
-|    |Amazfit T-Rex|VULTURE|||
-|    |Amazfit GTR 42mm swarosky |MILI_HAWK_SWK|||
-|    |Ares| MILI_ANETO| ||
-| W  |Amazfit GTS|MILI_KESTREL_W|0x29|257|V0.36.19.20|app mod|
+| CN |Amazfit GTS (LITE)          | MILI_KESTREL_L||
+| W  |Amazfit GTS (LITE)          | MILI_KESTREL_WL||
+| W  |Amazfit GTR (47mm)          | MILI_FALCON_W  |0x24|256| 0.31.19.17|sniff|
+| CN |Amazfit GTR (42mm)          | MILI_HAWK      |37/0x25||
+| W  |Amazfit GTR (42mm)          | MILI_HAWK_W    |38/0x26|257| 0.32.19.4|app mod|
+| W  |Amazfit GTS                 | MILI_KESTREL_W |41/0x29|257|V0.36.19.20|app mod|
+|    |Amazfit GTR LITE (47mm)     | MILI_FALCON_WL |46/0x2e|  0.31.19.32|app mod|
+|    |Amazfit T-Rex               | MILI_VULTURE|||
+|    |Amazfit GTR (42mm) swarosky | MILI_HAWK_SWK|||
+|    |Amazfit Ares                | MILI_ANETO| ||
 
 
  
