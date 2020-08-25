@@ -10,5 +10,10 @@
 | CN |MIB4 |V0.25.129.5, V0.25.130.5, V0.25.131.5 |https://geekdoing.com/threads/how-to-check-hardware-variants-mili_cinco-mi-band-4-mi-smart-band-4-of-the-mi-band-4.956/|
 | W  |MIB4 |V0.25.17.5, V0.25.18.5, V0.25.19.5 |https://geekdoing.com/threads/how-to-check-hardware-variants-mili_cinco-mi-band-4-mi-smart-band-4-of-the-mi-band-4.956/|
 | CN |MIB4(nfc) | V0.25.131.21|https://geekdoing.com/threads/how-to-check-hardware-variants-mili_cinco-mi-band-4-mi-smart-band-4-of-the-mi-band-4.956/|
+| CN |Amazfit GTS (LITE)| KESTREL_L||
+| W  |Amazfit GTS (LITE)| KESTREL_WL||
+|    |Amazfit T-Rex|VULTURE|||
+|    |Amazfit GTR 42mm swarosky |HAWK_SWK|||
+|    |Ares| Aneto| ||
 
  
