@@ -12,6 +12,7 @@
 | CN |MIB4(nfc) | V0.25.131.21|https://geekdoing.com/threads/how-to-check-hardware-variants-mili_cinco-mi-band-4-mi-smart-band-4-of-the-mi-band-4.956/|
 | CN |Amazfit GTS (LITE)| KESTREL_L||
 | W  |Amazfit GTS (LITE)| KESTREL_WL||
+| W  |Amazfit GTR (47mm)| FALCON_W| 0.31.19.17||
 |    |Amazfit T-Rex|VULTURE|||
 |    |Amazfit GTR 42mm swarosky |HAWK_SWK|||
 |    |Ares| Aneto| ||
