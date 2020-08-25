@@ -9,7 +9,7 @@
 | W  |MIB3 |MILI_Hankou|||V0.23.18.49, V0.23.19.49, V0.23.35.49| https://geekdoing.com/threads/how-to-check-hardware-variants-mili_wuhan-mili_hankou-mili_rio-mili_chongqing-of-the-mi-band-3-i.848/|
 |India|MIB3|MILI_Rio| ||
 | CN |MIB4 |MILI_|||V0.25.129.5, V0.25.130.5, V0.25.131.5 |https://geekdoing.com/threads/how-to-check-hardware-variants-mili_cinco-mi-band-4-mi-smart-band-4-of-the-mi-band-4.956/|
-| W  |MIB4 |MILI_|||V0.25.17.5, V0.25.18.5, V0.25.19.5 |https://geekdoing.com/threads/how-to-check-hardware-variants-mili_cinco-mi-band-4-mi-smart-band-4-of-the-mi-band-4.956/|
+| W  |MIB4 |MILI_CINCO_L|25|257|V0.25.17.5, V0.25.18.5, V0.25.19.5 |https://geekdoing.com/threads/how-to-check-hardware-variants-mili_cinco-mi-band-4-mi-smart-band-4-of-the-mi-band-4.956/|
 | CN |MIB4(nfc) |MILI_||| V0.25.131.21|https://geekdoing.com/threads/how-to-check-hardware-variants-mili_cinco-mi-band-4-mi-smart-band-4-of-the-mi-band-4.956/|
 | CN |Amazfit GTS (LITE)| MILI_KESTREL_L||
 | W  |Amazfit GTS (LITE)| MILI_KESTREL_WL||
