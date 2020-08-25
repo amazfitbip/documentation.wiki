@@ -1,5 +1,6 @@
 |VER | Model       |Codename | Hw revision|SRC|
 |----|-------------|-|------------|---|
+| CN |Amazfit Cor |MILI_TEMPO | 0.12.6.1 |sniff|
 | CN |Amazfit Bip |MILI_PEYTO |v0.11.1.4, v0.11.131.5 ||
 |    |Amazfit Bip |MILI_PEYTO |v0.11.2.4, v0.11.19.5, v0.11.2.5 | https://github.com/AzagraMac/customFirmware-AmazfitBip|
 |    |Cor 2|MILI_BEATS| V0.21.19.39|https://github.com/Freeyourgadget/Gadgetbridge/issues/1689|
@@ -12,7 +13,7 @@
 | CN |MIB4(nfc) |MILI_| V0.25.131.21|https://geekdoing.com/threads/how-to-check-hardware-variants-mili_cinco-mi-band-4-mi-smart-band-4-of-the-mi-band-4.956/|
 | CN |Amazfit GTS (LITE)| MILI_KESTREL_L||
 | W  |Amazfit GTS (LITE)| MILI_KESTREL_WL||
-| W  |Amazfit GTR (47mm)| MILI_FALCON_W| 0.31.19.17||
+| W  |Amazfit GTR (47mm)| MILI_FALCON_W| 0.31.19.17|sniff|
 |    |Amazfit T-Rex|VULTURE|||
 |    |Amazfit GTR 42mm swarosky |MILI_HAWK_SWK|||
 |    |Ares| MILI_ANETO| ||
