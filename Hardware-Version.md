@@ -1,5 +1,5 @@
-|VER | Model       |Codename | Hw revision|SRC|
-|----|-------------|-|------------|---|
+|VER | Model       |ID|PSRC|Codename | Hw revision|SRC|
+|----|-------------|--|----|-|------------|---|
 | CN |Amazfit Cor |MILI_TEMPO | 0.12.6.1 |sniff|
 | CN |Amazfit Bip |MILI_PEYTO |v0.11.1.4, v0.11.131.5 ||
 |    |Amazfit Bip |MILI_PEYTO |v0.11.2.4, v0.11.19.5, v0.11.2.5 | https://github.com/AzagraMac/customFirmware-AmazfitBip|
@@ -17,5 +17,7 @@
 |    |Amazfit T-Rex|VULTURE|||
 |    |Amazfit GTR 42mm swarosky |MILI_HAWK_SWK|||
 |    |Ares| MILI_ANETO| ||
+| W  |Amazfit GTS|MILI_KESTREL_W|0x29|257|V0.36.19.20|app mod|
+
 
  
